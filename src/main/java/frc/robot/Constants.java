@@ -257,8 +257,8 @@ public class Constants {
         public static final double WINCH_I = 0;
         public static final double WINCH_D = 0.04;
 
-        public static final double WINCH_IN_LIMIT = 290.0;
-        public static final double WINCH_OUT_LIMIT = 38.0;
+        public static final double WINCH_IN_LIMIT = 299.0;
+        public static final double WINCH_OUT_LIMIT = 39.0;
         public static final SparkMaxConfig WINCH_MOTOR_CONFIG = new SparkMaxConfig() {
             {
                 idleMode(IdleMode.kBrake);
@@ -279,8 +279,8 @@ public class Constants {
 
     public class ServoConstants {
         public static final int kFlapServoChannel = 9;
-        public static final double kServoUpAngle = 180;
-        public static final double kServoDownAngle = 130;
+        public static final double kServoUpAngle = 110;
+        public static final double kServoDownAngle = 0;
     }
 
     public class VisionConstants {

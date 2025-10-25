@@ -31,12 +31,12 @@ public class FieldConstants {
         Units.inchesToMeters(299.438); // Measured from the inside of starting line
 
     //Left Red Branches
-    public static final double LEFT_RED_BRANCH_A = 0;
-    public static final double LEFT_RED_BRANCH_C = 0;
-    public static final double LEFT_RED_BRANCH_E = 0;
-    public static final double LEFT_RED_BRANCH_G = 0;
-    public static final double LEFT_RED_BRANCH_I = 0;
-    public static final double LEFT_RED_BRANCH_K = 0;
+    public static final double LEFT_RED_BRANCH_A = 2.5; //between -4 and -1 , after -1.6, 0.6
+    public static final double LEFT_RED_BRANCH_C = 0.9; // before -0.2, 1.6 after 
+    public static final double LEFT_RED_BRANCH_E = 1.0;
+    public static final double LEFT_RED_BRANCH_G = 1.0;
+    public static final double LEFT_RED_BRANCH_I = 1.0;
+    public static final double LEFT_RED_BRANCH_K = 1.0;
     //Left Blue Branches
     public static final double LEFT_BLUE_BRANCH_A = 0;
     public static final double LEFT_BLUE_BRANCH_C = 0;
@@ -46,11 +46,11 @@ public class FieldConstants {
     public static final double LEFT_BLUE_BRANCH_K = 0;
     //Right Red Branches
     public static final double RIGHT_RED_BRANCH_B = 0;
-    public static final double RIGHT_RED_BRANCH_D = 0;
-    public static final double RIGHT_RED_BRANCH_F = 0;
+    public static final double RIGHT_RED_BRANCH_D = 1.0;
+    public static final double RIGHT_RED_BRANCH_F = -1.0;
     public static final double RIGHT_RED_BRANCH_H = 0;
     public static final double RIGHT_RED_BRANCH_J = 0;
-    public static final double RIGHT_RED_BRANCH_L = 0;
+    public static final double RIGHT_RED_BRANCH_L =  1.0;
     //Right Blue Branches
     public static final double RIGHT_BLUE_BRANCH_B = 0;
     public static final double RIGHT_BLUE_BRANCH_D = 0;
