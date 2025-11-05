@@ -128,6 +128,8 @@ public class RobotContainer {
     }
 
     private void configureBindingsComp() {
+        SmartDashboard.putNumber("maxAngularRatePercent Binding", maxAngularRatePercent);
+        SmartDashboard.putNumber("maxSpeedPercent Binding", maxSpeedPercent);
         // ===================================== Driver Controls =====================================
         // Drivetrain
         // Note that X is defined as forward according to WPILib convention,
@@ -289,12 +291,13 @@ public class RobotContainer {
 
     public void slowMode(boolean isSlow) {
         if (isSlow) {
-            maxAngularRatePercent = 0.1;
-            maxSpeedPercent = 0.2;
+            maxSpeedPercent = 0.2;      
         } else {
-            maxAngularRatePercent = 1.0;
             maxSpeedPercent = 1.0;
         }
+        SmartDashboard.putNumber("maxAngularRatePercent", maxAngularRatePercent);
+        SmartDashboard.putNumber("maxSpeedPercent", maxSpeedPercent);
+
     }
 
     public void cardinalDriveMode(boolean isCardinalDrive) {

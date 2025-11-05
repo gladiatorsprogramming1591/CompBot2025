@@ -258,7 +258,7 @@ public class Constants {
         public static final double WINCH_D = 0.04;
 
         public static final double WINCH_IN_LIMIT = 299.0;
-        public static final double WINCH_OUT_LIMIT = 39.0;
+        public static final double WINCH_OUT_LIMIT = 35.0;
         public static final SparkMaxConfig WINCH_MOTOR_CONFIG = new SparkMaxConfig() {
             {
                 idleMode(IdleMode.kBrake);
