@@ -1,5 +1,7 @@
 package frc.robot.utilities;
 
+import java.nio.file.attribute.PosixFileAttributes;
+
 import com.pathplanner.lib.commands.PathPlannerAuto;
 import com.pathplanner.lib.path.PathConstraints;
 import edu.wpi.first.wpilibj.smartdashboard.SendableChooser;
@@ -12,6 +14,7 @@ public class AutoManager {
     private CommandSwerveDrivetrain drivetrain;
     private String leftSide3PieceName = "StartLineJCoral";
     private String rightSide3PieceName = "StartLineFCoral";
+    
 
     private PathConstraints constraints = new PathConstraints(
             7, 3, 1, 1
@@ -24,6 +27,7 @@ public class AutoManager {
         autos.addOption("Left L4 3 Piece", wrapAutoWithPose(new PathPlannerAuto(leftSide3PieceName)));
         autos.addOption("Right L4 3 Piece", wrapAutoWithPose(new PathPlannerAuto(leftSide3PieceName, true)));
         autos.addOption("CenterAuto", wrapAutoWithPose(new PathPlannerAuto("CenterAuto", false)));
+        autos.addOption("OpenHouse", new PathPlannerAuto("OpenHouse"));
     }
 
     private Command wrapAutoWithPose(PathPlannerAuto autoCommand) {
