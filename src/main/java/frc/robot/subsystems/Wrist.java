@@ -105,7 +105,7 @@ public class Wrist extends SubsystemBase {
          return new InstantCommand(()->setAngle(WristConstants.WRIST_STOW)); 
     }
     public Command GroundIntakePositionCommand(){
-         return new InstantCommand(()->setAngle(WristConstants.GROUND_INTAKE)); 
+         return new InstantCommand(()->setAngle(WristConstants.GROUND_INTAKE2)); 
     }
 
     public Command IntakePositionCommand(){

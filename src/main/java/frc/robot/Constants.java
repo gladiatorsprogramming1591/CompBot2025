@@ -173,6 +173,7 @@ public class Constants {
         public static final double WRIST_INTAKE = 255.0; // 254
         public static final double WRIST_STOW = WRIST_INTAKE + 12 + 4;
         public static final double GROUND_INTAKE = WRIST_INTAKE + 70.0;
+        public static final double GROUND_INTAKE2 = WRIST_INTAKE + 35.0;
         public static final double WRIST_PROCESSOR = WRIST_INTAKE + 23.0;
         public static final double WRIST_L1 = WRIST_INTAKE + 16.0;
         public static final double WRIST_L2 = WRIST_INTAKE + 39.0;
